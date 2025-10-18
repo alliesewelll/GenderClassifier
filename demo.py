@@ -14,4 +14,4 @@ clf = clf.fit(X,Y) #trains decision tree on above dataset
 
 prediction = clf.predict([[190, 70, 43]])
 
-print prediction
+print (prediction)
